@@ -1,14 +1,17 @@
 {
-  "name": "dogerat",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "engines": {
-    "node": "18.x"
-  },
-  "scripts": {
-    "start": "node index.js"
-  },
-  "author": "shiva yadav",
-  "license": "ISC"
+"name": "dogerat",
+"version": "1.0.0",
+"description": "",
+"main": "index.js",
+"engines": {
+"node": "18.x"
+},
+"scripts": {
+"start": "node index.js"
+},
+"dependencies": {
+"express": "^4.21.2"
+},
+"author": "shiva yadav",
+"license": "ISC"
 }
